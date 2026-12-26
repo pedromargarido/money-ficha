@@ -2,16 +2,15 @@
   "client_id": "https://pedromargarido.github.io/money-ficha/belvo.json",
   "client_name": "money (uso pessoal)",
   "redirect_uris": [
-    "http://127.0.0.1:8765/callback"
+    "https://pedromargarido.github.io/money-ficha/volta.html"
   ],
   "grant_types": [
     "authorization_code",
-    "refresh_token",
-    "urn:ietf:params:oauth:grant-type:device_code"
+    "refresh_token"
   ],
   "response_types": [
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "openid offline_access"
+  "scope": "openid email offline_access"
 }
